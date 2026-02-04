@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The design outputs moving squared blocks on the VGA output. A green and blue checkerboard pattern is moving towards the top right corner, while larger red blocks are moving to the left.
 
 ## How to test
 
-Explain how to use your project
+Connect to a 640x480 screen and observe the pattern moving as described above.
 
 ## External hardware
 
